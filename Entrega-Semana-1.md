@@ -1,6 +1,7 @@
 ## Entrega Semana 1
 
-### Acta de Constitución [Enlace](https://github.com/user-attachments/files/21703149/Acta-de-Constitucion.pdf)
+### Acta de Constitución [Enlace](https://github.com/user-attachments/files/21706187/Acta-de-Constitucion.pdf)
+
 
 ### Tablero [Enlace](https://uniandes-team-2025.atlassian.net/jira/software/projects/PMG/boards/2)
 
