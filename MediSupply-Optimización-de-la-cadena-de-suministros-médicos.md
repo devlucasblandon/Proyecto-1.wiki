@@ -6,3 +6,9 @@
 |Publio Diaz Paez | p.diazp@uniandes.edu.co|
 |Jessica Daniela Páez Jiménez | jd.paezj1@uniandes.edu.co|
 |Margarita Forero | e.foreros@uniandes.edu.co|
+
+### Tutor asignado
+|Nombre|Correo|
+|--|--|
+|Germán González Montero | g.gonzalez10@uniandes.edu.co|
+
