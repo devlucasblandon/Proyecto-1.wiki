@@ -14,3 +14,9 @@
 |--|--|
 |Germán González Montero | g.gonzalez10@uniandes.edu.co|
 
+***
+
+## Entregables 
+
+[Semana I](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-1)
+
