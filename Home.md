@@ -20,3 +20,5 @@
 
 [Semana I](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-1)
 
+[Semana II](https://github.com/devlucasblandon/Proyecto-1/wiki/Entrega-Semana-2)
+
